@@ -1,0 +1,244 @@
+Prompt 03 – AI Health Education Assistant
+
+Implement the Wellbeing AI Health Education Assistant.
+
+Allow users to ask general cancer and TB awareness questions.
+Use trusted WHO and government health information sources.
+Display references alongside answers.
+Include clear medical safety boundaries.
+Never diagnose, predict individual medical risks, prescribe treatments or replace clinicians.
+Handle unsupported questions safely.
+Protect user privacy and avoid storing sensitive health conversations.
+Implement loading, error and empty states.
+Test source attribution and safety behavior.
+
+Prompt 04 – Myth vs Fact Challenge
+
+Build the interactive Myth vs Fact Challenge.
+
+Create separate cancer and TB question categories.
+Display one question at a time with answer options.
+Provide immediate correct/incorrect feedback and educational explanations.
+Show trustworthy references for every answer.
+Calculate scores from actual answers.
+Include progress tracking, completion summaries and retry functionality.
+Do not fabricate medical facts.
+Test scoring, answer validation and navigation.
+
+Prompt 05 – Community Awareness Dashboard
+
+Implement the Community Awareness Dashboard.
+
+Display verified platform metrics:
+- Workshops conducted.
+- Participation.
+- Languages reached.
+- Quiz engagement.
+- Knowledge changes where measured.
+
+Use real recorded data only.
+Clearly distinguish actual results from unavailable metrics.
+Include date filters and responsive visualizations.
+Never generate fake participation numbers or impact statistics.
+Test calculations and empty-data states.
+
+Prompt 06 – Healthcare Resource Finder
+
+Build the Healthcare Resource Finder.
+
+Organize verified government TB services, cancer screening facilities and public-health programmes.
+Include facility name, address, contact information, service details, source and last-verified date.
+Provide search and location-based filtering where supported.
+Clearly identify outdated or unverified listings.
+Never invent facilities, phone numbers or available services.
+Do not present listings as medical endorsements.
+Test search, filtering and listing validation.
+
+Prompt 07 – Personalized Learning Path
+
+Implement Personalized Learning Paths.
+
+Let users select educational interests:
+TB transmission, cancer awareness, risk reduction, screening and stigma.
+Recommend relevant lessons and quizzes based on selected interests and demonstrated educational progress.
+Show learning progress and completed modules.
+Keep recommendations educational, not medical or risk-based.
+Allow users to change their interests.
+Test recommendation logic and progress calculations.
+
+Prompt 08 – Public Health Research Lab
+
+Build the Public Health Research Lab.
+
+Implement voluntary anonymous awareness surveys.
+Organize questions around cancer and TB knowledge gaps.
+Collect the minimum necessary information.
+Avoid names, contact details and identifiable medical information.
+Provide transparent survey methodology and limitations.
+Aggregate responses only when privacy safeguards are satisfied.
+Include consent information and appropriate adult/professional review requirements before collecting real participant data.
+Do not publish fabricated research findings.
+Test anonymity and aggregation logic.
+
+Prompt 09 – Volunteer Network
+
+Implement the Wellbeing Volunteer Network.
+
+Allow volunteers to coordinate awareness sessions, access approved educational materials and record campaign activities.
+Include campaign information, participation records and activity status.
+Provide appropriate moderation and administrative approval.
+Protect volunteer information and prevent unauthorized access.
+Do not publish personal volunteer details without consent.
+Do not create fake volunteer activity.
+Test campaign workflows and permissions.
+
+Section 2 – Advanced differentiating features
+Prompt 10 – Health Literacy Score
+
+Implement the Health Literacy Score.
+
+Calculate educational progress using completed awareness quizzes and learning activities.
+Show topic-wise progress and improvement over time.
+Explain how the score is calculated.
+Ensure the score represents health knowledge, NOT personal medical risk, health status or disease probability.
+Do not invent scores or award points for incomplete activities.
+Test score calculations and edge cases.
+
+Prompt 11 – Audio Health Library
+
+Implement the Audio Health Library.
+
+Allow users to listen to approved cancer and TB educational content.
+Support English, Hindi and Telugu audio resources.
+Include play, pause, progress and playback controls.
+Display transcripts and corresponding written lessons.
+Provide accessible controls and mobile support.
+Use verified audio content only.
+Handle unavailable audio gracefully.
+Test playback and language selection.
+
+Prompt 12 – Stigma Awareness Module
+
+Build the Stigma Awareness Module.
+
+Focus particularly on TB-related discrimination and misconceptions.
+Create educational scenarios, myth-versus-fact activities and respectful explanations.
+Promote understanding, dignity and social inclusion.
+Avoid stigmatizing language and unsupported claims.
+Use credible public-health references.
+Test content navigation and accessibility.
+
+Prompt 13 – Open Research Reports
+
+Implement Open Research Reports.
+
+Provide a public library of completed awareness research reports.
+Include research objectives, methodology, sample limitations, aggregated findings and publication dates.
+Clearly distinguish measured results from interpretations.
+Provide downloadable reports and accessible summaries.
+Never invent findings or imply clinical validation.
+Only publish appropriately reviewed and privacy-protected research.
+Test report navigation and downloads.
+
+Prompt 14 – Community Knowledge Map
+
+Implement the Community Knowledge Map.
+
+Visualize aggregated public-health awareness gaps by area.
+Use appropriately anonymized and sufficiently aggregated survey data.
+Display topic-wise knowledge patterns.
+Include data collection dates, sample sizes and methodological limitations.
+Suppress small groups that could expose individuals.
+Never infer disease prevalence or individual medical risk.
+Never generate synthetic data presented as actual community findings.
+Test privacy safeguards and map rendering.
+
+Section 3 – Signature feature
+Prompt 15 – Wellbeing Community Health Intelligence
+
+(Signature project feature)
+
+This is the central idea of your PDF. The following prompt connects the research, education and community features into one working cycle.
+
+Build Wellbeing Community Health Intelligence.
+
+Connect the following workflow:
+
+1. Conduct voluntary anonymous awareness surveys.
+2. Identify common cancer and TB misconceptions.
+3. Identify community educational knowledge gaps.
+4. Recommend accessible English, Hindi and Telugu learning resources.
+5. Support awareness sessions through schools and community groups.
+6. Conduct pre-session and post-session knowledge assessments.
+7. Calculate actual changes in knowledge.
+8. Generate transparent community impact reports.
+
+Connect existing modules instead of duplicating functionality.
+Use real collected data only.
+Include methodology, limitations and privacy safeguards.
+Never claim medical outcomes or disease prevention.
+Test the complete end-to-end workflow.
+
+Section 4 – Recommended development phases
+These prompts ensure the original four-phase roadmap is completed and verified.
+Prompt	Development phase
+16	Phase 1 – Foundation integration
+17	Phase 2 – Learning tools integration
+18	Phase 3 – Community integration
+19	Phase 4 – Research and evaluation
+
+
+Prompt 16 – Phase 1 Integration
+
+Integrate Phase 1: Foundation.
+Connect Cancer Education, TB Education, multilingual support and Myth vs Fact challenges.
+Verify navigation, content references, translations and quiz functionality.
+Remove duplicate implementations.
+Test all user journeys.
+
+Prompt 17 – Phase 2 Integration
+
+Integrate Phase 2: Learning Tools.
+Connect the AI Education Assistant, Personalized Learning Paths and Audio Health Library.
+Ensure consistent educational content, trusted references and medical safety boundaries.
+Test the complete learning experience.
+
+Prompt 18 – Phase 3 Integration
+
+Integrate Phase 3: Community.
+Connect Volunteer Network, Awareness Campaigns and Healthcare Resource Finder.
+Implement appropriate permissions, moderation and verified records.
+Ensure actual campaign activities are distinguishable from planned activities.
+Test all community workflows.
+
+Prompt 19 – Phase 4 Integration
+
+Integrate Phase 4: Research and Evaluation.
+Connect anonymous surveys, knowledge-gap analysis, Community Knowledge Map and Open Research Reports.
+Implement privacy-protected aggregation, pre/post assessments and transparent reporting.
+Ensure every published metric is traceable to actual data.
+Test the complete research workflow.
+
+Section 5 – Safety, accuracy and credibility
+Prompt 20 – Final Safety and Credibility Audit
+
+(Mandatory before public launch)
+
+Perform a comprehensive Wellbeing safety, accuracy and credibility audit.
+
+Verify:
+1. All health content uses trusted sources.
+2. Every lesson displays citations and update dates.
+3. AI assistant cannot diagnose or prescribe treatment.
+4. Medical concerns direct users to qualified professionals.
+5. No identifiable medical information is unnecessarily collected.
+6. Survey participation is voluntary and appropriately reviewed.
+7. Community statistics use actual validated data.
+8. Research reports disclose methodology and limitations.
+9. Healthcare listings are verified and dated.
+10. No unsupported claims about preventing, detecting or treating diseases exist.
+
+Fix confirmed technical and safety issues.
+Do not fabricate missing content or evidence.
+Run security, accessibility and functional tests.
+Produce a final audit report with unresolved risks.
